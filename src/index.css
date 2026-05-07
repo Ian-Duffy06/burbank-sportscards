@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-lexend: "Lexend", sans-serif;
+
+  --color-brand-red: #ff5540;
+  --color-brand-red-dark: #cc3322;
+
+  --color-surface: #131313;
+  --color-surface-low: #1b1b1b;
+  --color-surface-lowest: #0e0e0e;
+  --color-surface-high: #2a2a2a;
+  --color-surface-highest: #353535;
+
+  --color-on-surface: #e2e2e2;
+  --color-on-surface-variant: #ebbbb4;
+
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+}
+
+body {
+  @apply bg-black text-on-surface antialiased;
+  font-family: var(--font-sans);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Material Symbols like style used in HTML */
+.filled-icon {
+  font-variation-settings: 'FILL' 1;
+}
